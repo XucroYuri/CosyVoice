@@ -57,3 +57,8 @@ pretrained_models/*
 !/Build-Package.ps1
 !/tts_more/Build-Package.ps1
 !/tts_more/locks/build-constraints.lock.txt
+
+# Tool state (not project artifacts)
+.omc/
+.claude/
+!.claude/settings.json
